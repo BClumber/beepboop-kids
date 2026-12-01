@@ -1,0 +1,30 @@
+{
+  "name": "BeepBoop",
+  "short_name": "BeepBoop",
+  "description": "Drive a four-legged robot dog on the Moon, Mars, Earth, Zero-G, Funland and the Zoo. Climb, jump, explore and learn colors, shapes, numbers and letters.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#05060a",
+  "theme_color": "#0a1630",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./?app=beepboop-kids"
+}
